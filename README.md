@@ -1,12 +1,12 @@
-# 📚 Kütüphane Yönetim Sistemi
+#  Kütüphane Yönetim Sistemi
 
 Python, ilişkisel SQLite veritabanı (`FOREIGN KEY`, `INNER JOIN`), Pandas, Plotly ve Streamlit kullanılarak geliştirilmiş; kitap kataloğu, üye yönetimi, ödünç/iade iş kuralları ve gecikme cezası takibi sunan web uygulaması.
 
-🔗 **Canlı Demo:** [Uygulamayı Tarayıcıda Aç](https://SENIN-KUTUPHANE-LINKIN.streamlit.app)
+🔗 **Canlı Demo:** [Uygulamayı Tarayıcıda Aç](https://kutuphane-yonetim.streamlit.app)
 
 ---
 
-## ✨ Öne Çıkan Özellikler
+##  Öne Çıkan Özellikler
 
 * **İlişkisel Veritabanı Mimarisi:** `kitaplar`, `uyeler` ve `odunc_islemleri` tabloları arasında `PRAGMA foreign_keys = ON` ile zorunlu ilişkisel bütünlük ve `INNER JOIN` sorguları.
 * **İş Kuralları ve Atomik İşlemler:** Müsait kopyası olmayan kitabın ödünç verilmesini ve aynı üyenin aynı kitabı ikinci kez almasını engelleyen kontroller; `commit/rollback` ile stok tutarlılığı.
@@ -17,7 +17,7 @@ Python, ilişkisel SQLite veritabanı (`FOREIGN KEY`, `INNER JOIN`), Pandas, Plo
 
 ---
 
-## 🛠️ Proje Mimarisi
+##  Proje Mimarisi
 
 | Dosya | Sorumluluk |
 |---|---|
@@ -28,10 +28,10 @@ Python, ilişkisel SQLite veritabanı (`FOREIGN KEY`, `INNER JOIN`), Pandas, Plo
 
 ---
 
-## 🚀 Yerel Ortamda Çalıştırma
+##  Yerel Ortamda Çalıştırma
 
 ```bash
-git clone [https://github.com/KULLANICI_ADIN/kutuphane-yonetim.git](https://github.com/KULLANICI_ADIN/kutuphane-yonetim.git)
+git clone [https://github.com/sucutanju12-gif/kutuphane-yonetim.git](https://github.com/sucutanju12-gif/kutuphane-yonetim.git)
 cd kutuphane-yonetim
 python -m venv .venv
 .venv\Scripts\activate
